@@ -1,0 +1,1 @@
+The code used in paper "Wearable Music2Emotion : Assessing Emotions Induced by AI-Generated Music through Portable EEG-fNIRS Fusion" (https://arxiv.org/abs/2508.04723).
